@@ -37,7 +37,7 @@ export default function ReleaseDetails() {
           Latest release details
         </Typography>
         <Typography variant="inherit" className={classes.changes}>
-         November 16, 2026 changes:
+         December 17, 2026 changes:
           </Typography>
   
 
